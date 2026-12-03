@@ -12,6 +12,8 @@ history/
 
 # Состояние планировщика фоновых задач (SQLite + WAL/SHM, Task18)
 scheduler.db*
+index.db*
+index.json
 scheduler.json
 
 # Артефакты сборки
@@ -20,3 +22,4 @@ bin/
 
 # ОС
 .DS_Store
+index-*.db*
