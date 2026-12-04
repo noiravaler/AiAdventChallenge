@@ -1,0 +1,154 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Length 431 >>
+stream
+BT /F1 18 Tf 60 760 Td (Testing & Automation Checklist) Tj ET
+BT /F1 11 Tf 60 720 Td (This checklist accompanies the testing guide. It condenses the) Tj ET
+BT /F1 11 Tf 60 702 Td (practices of the team manual into printable pages: planning,) Tj ET
+BT /F1 11 Tf 60 684 Td (test design, automation layers, CI integration and metrics.) Tj ET
+BT /F1 11 Tf 60 666 Td (Use it during release readiness reviews and quarterly audits.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 567 >>
+stream
+BT /F1 18 Tf 60 760 Td (1. Release readiness) Tj ET
+BT /F1 11 Tf 60 720 Td (- All critical user journeys covered by automated E2E tests.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Regression suite green on the release candidate build.) Tj ET
+BT /F1 11 Tf 60 684 Td (- No open blocker or critical defects; majors have workarounds.) Tj ET
+BT /F1 11 Tf 60 666 Td (- Database migrations tested on a production-size copy.) Tj ET
+BT /F1 11 Tf 60 648 Td (- Rollback procedure documented and rehearsed.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Monitoring dashboards and alerts verified.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+8 0 obj
+<< /Length 571 >>
+stream
+BT /F1 18 Tf 60 760 Td (2. Test design quality) Tj ET
+BT /F1 11 Tf 60 720 Td (- Every requirement maps to at least one test case.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Equivalence classes and boundary values documented.) Tj ET
+BT /F1 11 Tf 60 684 Td (- Decision tables exist for combinatorial business rules.) Tj ET
+BT /F1 11 Tf 60 666 Td (- Pairwise reduction applied to multi-parameter matrices.) Tj ET
+BT /F1 11 Tf 60 648 Td (- Negative cases include malformed input and abuse strings.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Test names state scenario and expected outcome.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 565 >>
+stream
+BT /F1 18 Tf 60 760 Td (3. Automation layers) Tj ET
+BT /F1 11 Tf 60 720 Td (- Unit tests: fast, isolated, deterministic, no I/O.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Integration tests: real database in a container.) Tj ET
+BT /F1 11 Tf 60 684 Td (- Contract tests: schema pinned on both sides of a service.) Tj ET
+BT /F1 11 Tf 60 666 Td (- UI tests: stable selectors, page objects, explicit waits.) Tj ET
+BT /F1 11 Tf 60 648 Td (- No sleep calls; only condition-based waits.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Flaky rate below one percent, quarantine with a ticket.) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 10 0 R >>
+endobj
+12 0 obj
+<< /Length 468 >>
+stream
+BT /F1 18 Tf 60 760 Td (4. Test data management) Tj ET
+BT /F1 11 Tf 60 720 Td (- Factories produce valid objects with meaningful defaults.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Tests create and clean up their own data.) Tj ET
+BT /F1 11 Tf 60 684 Td (- No shared golden user across parallel workers.) Tj ET
+BT /F1 11 Tf 60 666 Td (- Production copies are masked for personal information.) Tj ET
+BT /F1 11 Tf 60 648 Td (- Unique prefixes per worker prevent cross-talk.) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 12 0 R >>
+endobj
+14 0 obj
+<< /Length 561 >>
+stream
+BT /F1 18 Tf 60 760 Td (5. Continuous integration) Tj ET
+BT /F1 11 Tf 60 720 Td (- Pre-commit: lint and affected unit tests under 30 seconds.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Pull request: unit plus integration under 15 minutes.) Tj ET
+BT /F1 11 Tf 60 684 Td (- Nightly: full regression, E2E and performance smoke.) Tj ET
+BT /F1 11 Tf 60 666 Td (- Release: full suite plus security scans.) Tj ET
+BT /F1 11 Tf 60 648 Td (- Red master is fixed or reverted within one hour.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Reports show screenshots, videos and request logs.) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 14 0 R >>
+endobj
+16 0 obj
+<< /Length 559 >>
+stream
+BT /F1 18 Tf 60 760 Td (6. Metrics that matter) Tj ET
+BT /F1 11 Tf 60 720 Td (- Escape rate: production defects over all defects, under 10%.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Flaky rate: unstable runs over all runs, under 1%.) Tj ET
+BT /F1 11 Tf 60 684 Td (- Time to feedback: PR verdict under 15 minutes.) Tj ET
+BT /F1 11 Tf 60 666 Td (- MTTR: mean time to repair under one day.) Tj ET
+BT /F1 11 Tf 60 648 Td (- Coverage trend reviewed per package, not as a vanity number.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Mutation score used to keep assertions strong.) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 16 0 R >>
+endobj
+18 0 obj
+<< /Length 565 >>
+stream
+BT /F1 18 Tf 60 760 Td (7. Common pitfalls) Tj ET
+BT /F1 11 Tf 60 720 Td (- Testing implementation details instead of behavior.) Tj ET
+BT /F1 11 Tf 60 702 Td (- Shared mutable fixtures causing cascading failures.) Tj ET
+BT /F1 11 Tf 60 684 Td (- Ignoring permanently red tests instead of fixing them.) Tj ET
+BT /F1 11 Tf 60 666 Td (- Sleep-based synchronization making suites slow and flaky.) Tj ET
+BT /F1 11 Tf 60 648 Td (- No cleanup leaving stale data on test environments.) Tj ET
+BT /F1 11 Tf 60 630 Td (- Happy-path only coverage missing error branches.) Tj ET
+endstream
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 18 0 R >>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000259 00000 n 
+0000000741 00000 n 
+0000000867 00000 n 
+0000001485 00000 n 
+0000001611 00000 n 
+0000002233 00000 n 
+0000002359 00000 n 
+0000002976 00000 n 
+0000003104 00000 n 
+0000003624 00000 n 
+0000003752 00000 n 
+0000004365 00000 n 
+0000004493 00000 n 
+0000005104 00000 n 
+0000005232 00000 n 
+0000005849 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+5977
+%%EOF
